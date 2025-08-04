@@ -1,0 +1,128 @@
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchbar2 {
+    background-color: rgb(255, 255, 255);
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.search2 {
+    width: 72%;
+    background-color: transparent;
+    border-color: transparent;
+}
+
+
+.aiSearch {
+    background-color: rgba(201, 201, 201, 0.705);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.aiSearchP {
+    padding: 2px;
+    margin: 0;
+    font-size: 16px;
+    font-family: monospace;
+}
+
+.heading {
+    color: rgb(110, 94, 0);
+    font-size: 70px;
+    font-family: monospace;
+    margin-bottom: 20px;
+}
+
+.savedSearches {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+    flex-wrap: nowrap; /* default - no wrap */
+}
+
+@media (max-width: 600px) {
+    .savedSearches {
+        flex-wrap: wrap; /* wrap items into multiple rows */
+        justify-content: center;
+    }
+
+    .searchbar2 {
+        background-color: rgb(255, 255, 255);
+        width: 60%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        padding: 5px 10px;
+        border-radius: 20px;
+        box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+
+    .search2 {
+        width: 40%;
+        background-color: transparent;
+        border-color: transparent;
+    }
+
+
+    .aiSearch {
+        background-color: rgba(201, 201, 201, 0.705);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        padding: 2px;
+    }
+
+    .aiSearchP {
+        padding: 2px;
+        margin: 0;
+        font-size: 8px;
+        font-family: monospace;
+    }
+
+    .heading {
+        color: rgb(110, 94, 0);
+        font-size: 70px;
+        font-family: monospace;
+        margin-bottom: 20px;
+    }
+}
+
+.iconBottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 100px;
+}
+
+.iconsP {
+    font-weight: bold;
+    font-family: monospace;
+}
+

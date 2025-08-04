@@ -1,9 +1,9 @@
-import React from "react";
+import Chrome from "./components/chrome";
 
 function App() {
   return (
     <div className="app">
-      <h1>Hello World!</h1>
+      <Chrome />
     </div>
   );
 }

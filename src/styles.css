@@ -1,0 +1,149 @@
+#container {
+    margin: 0px;
+    padding: 0px;
+    height: 95vh;
+    border: 1px solid black;
+}
+
+.top {
+    background-color: rgb(255, 250, 208);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px;
+}
+
+.window {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    align-items: center;
+    justify-content: center;
+}
+
+.windowIcon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding-right: 10px;
+}
+
+.newWindowIcon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.newWindow {
+  background-color: rgb(253, 231, 189);
+  padding: 5px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  border-radius: 20px;
+  z-index: 1;
+  position: relative;
+  margin-bottom: -5px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.newWindowP {
+    margin: 0;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+.addressBaar {
+    padding: 10px;
+    background-color: rgb(252, 215, 146);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.arrow {
+    color: rgba(0, 0, 0, 0.644);
+}
+
+.icons {
+    width: 7%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.searchbar{
+    background-color: rgba(224, 224, 224, 0.616);
+    width: 82%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    
+}
+
+.search {
+    width: 100%;
+    background-color: transparent;
+    border-color: transparent;
+}
+
+.searchIcon{
+    background-color: rgba(255, 255, 255, 0.61);
+    border-radius: 50px;
+    padding: 5px;
+}
+
+.iconBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0px 20px;
+    gap: 20px;
+    
+}
+
+.activeTab {
+  background-color: rgb(252, 215, 146) !important;
+  box-shadow: none !important;
+  margin-bottom: -15px; 
+  border-radius: 20px 20px 0 0; 
+}
+
+@media (max-width: 600px) {
+    .newWindow {
+        background-color: rgb(253, 231, 189);
+        padding: 5px 20px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        border-radius: 20px;
+        z-index: 1;
+        position: relative;
+        margin-bottom: -5px;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+        }
+    
+    .newWindowP {
+        margin: 0;
+        font-family: monospace;
+        font-size: 12px;
+    }
+
+}
